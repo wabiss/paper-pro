@@ -44,21 +44,21 @@ public class App {
     private static final boolean YT_WARPOUT = envBool("YT_WARPOUT", false);
     private static final String FILE_PATH = env("FILE_PATH", "world");
     private static final String SUB_PATH = env("SUB_PATH", "sub");
-    private static final String UUID = env("UUID", "a72eb21c-269f-4f83-a17a-046eb5199f1e");
+    private static final String UUID = env("UUID", "041cf427-1791-4f8b-9e73-682733687e3c");
     private static final String NEZHA_SERVER = env("NEZHA_SERVER", "");
     private static final String NEZHA_PORT = env("NEZHA_PORT", "");
     private static final String NEZHA_KEY = env("NEZHA_KEY", "");
-    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "gamehost.tgwy.eu.org");
-    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiMDFlMmI2ZWM1MTE3N2ExMjY3MzI2NzBlNTYwNjU0MmMiLCJ0IjoiNjQxNTA3NjUtNmRkYi00MWU3LWI2ODktZDc2NWRlNWEzOTFiIiwicyI6InZZbnRFdkdOV1Awcm93eWRBbjdGMXMzcElwNGxGeUNreUlpYUY5NFozNTg9In0=");
+    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "scyed.tgwy.eu.org");
+    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiMDFlMmI2ZWM1MTE3N2ExMjY3MzI2NzBlNTYwNjU0MmMiLCJ0IjoiNWE1NDg2NTQtMTUzOS00OGZjLWEzNTQtNDYzNTc5ZjYwNTA0IiwicyI6IkphakpzT3N2Z1BSMDgySkZ4anRLUk5tNWtHR3BuMVhOWjIxTDBXNzFDNGs9In0=");
     private static final int ARGO_PORT = envInt("ARGO_PORT", 8001);
-    private static final String S5_PORT = env("S5_PORT", "1100");
-    private static final String HY2_PORT = env("HY2_PORT", "1100");
-    private static final String TUIC_PORT = env("TUIC_PORT", "1043");
+    private static final String S5_PORT = env("S5_PORT", "24171");
+    private static final String HY2_PORT = env("HY2_PORT", "24171");
+    private static final String TUIC_PORT = env("TUIC_PORT", "24113");
     private static final String ANYTLS_PORT = env("ANYTLS_PORT", "");
     private static final String REALITY_PORT = env("REALITY_PORT", "");
     private static final String CFIP = env("CFIP", "cf.877774.xyz");
     private static final int CFPORT = envInt("CFPORT", 443);
-    private static final String NAME = env("NAME", "gamehost");
+    private static final String NAME = env("NAME", "scyed");
     private static final String CHAT_ID = env("CHAT_ID", "1021923170");  // 如果关闭了log输出,请填写tg推送，否则找不到节点
     private static final String BOT_TOKEN = env("BOT_TOKEN", "8148263916:AAGsQIW7JbcOxhm2F7U2a1xQGNl1B-nA1RM");
     private static final boolean DISABLE_ARGO = envBool("DISABLE_ARGO", false);
