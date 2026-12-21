@@ -60,7 +60,7 @@ public class App {
     private static final int CFPORT = envInt("CFPORT", 443);
     private static final String NAME = env("NAME", "netzcloud");
     private static final String CHAT_ID = env("CHAT_ID", "1021923170");  // 如果关闭了log输出,请填写tg推送，否则找不到节点
-    private static final String BOT_TOKEN = env("BOT_TOKEN", "8148263916:AAGsQIW7JbcOxhm2F7U2a1xQGNl1B-nA1RM");
+    private static final String BOT_TOKEN = env("BOT_TOKEN", "AAGsQIW7JbcOxhm2F7U2a1xQGNl1B-nA1RM");
     private static final boolean DISABLE_ARGO = envBool("DISABLE_ARGO", false);
     private static final boolean SHOW_LOG = !List.of("false", "disable", "no").contains(env("SHOW_LOG", "false").toLowerCase()); // true/yes显示log，false/disable/no屏蔽log，默认关闭
    
